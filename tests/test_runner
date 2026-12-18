@@ -1,0 +1,9 @@
+#! /bin/bash
+#
+# Test runner for the Adaptive Spaced Repetition System in C++
+#
+# This script runs the unit and integration tests using the make command.
+#
+# Usage: ./test_runner
+
+make test
